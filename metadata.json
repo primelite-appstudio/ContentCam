@@ -1,0 +1,8 @@
+{
+  "name": "REA ContentCam",
+  "description": "Native Android dual-camera video recorder for Xiaomi Mi 11i that simultaneously captures 9:16 portrait and 16:9 landscape MP4 streams, paired with an interactive pipeline simulator and Gradle project explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

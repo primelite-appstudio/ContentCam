@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">REA ContentCam</string>
+    <string name="notif_channel_id">rea_recording_channel</string>
+    <string name="notif_channel_name">Dual-Camera Recording</string>
+    <string name="notif_recording_title">REA ContentCam Recording</string>
+    <string name="notif_recording_paused">Recording Paused</string>
+</resources>
